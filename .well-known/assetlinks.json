@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.hamseidou.twa",
+      "sha256_cert_fingerprints": [
+        "13:DF:EC:F9:CC:49:31:3A:E7:7E:07:86:2E:74:7E:4B:8F:28:3D:06:11:63:5C:2E:D0:A6:BC:09:8F:ED:3E:F0"
+      ]
+    }
+  }
+]
